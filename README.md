@@ -2,8 +2,6 @@
 
 Провайдеро-независимый шлюз к ИИ-сервисам с OpenAI-совместимым API для Yii2: чат, эмбеддинги, каталог моделей, проверка баланса, расчёт стоимости, журнал запросов, системные промпты и админка.
 
-A provider-agnostic AI gateway module for Yii2. It talks to any OpenAI-compatible API (OpenAI, local gateways, compatible cloud providers), with configurable providers, chat/embeddings, model catalog, balance checks, cost calculation, request logging, system prompts and a Bootstrap 5 admin UI.
-
 ## Возможности
 
 - Провайдеры описываются конфигурацией: `base_url`, пути API, заголовки, включение/отключение, эмбеддинги.
