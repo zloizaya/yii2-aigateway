@@ -1,0 +1,65 @@
+{
+    "name": "zloizaya/yii2-aigateway",
+    "description": "Provider-agnostic AI gateway module for Yii2: OpenAI-compatible chat, embeddings, model catalog, balance and request log.",
+    "type": "yii2-extension",
+    "license": "BSD-3-Clause",
+    "keywords": [
+        "yii2",
+        "yii2-module",
+        "ai",
+        "ai-gateway",
+        "openai",
+        "llm",
+        "chat",
+        "embeddings"
+    ],
+    "authors": [
+        {
+            "name": "Sergey Demin"
+        }
+    ],
+    "homepage": "https://github.com/zloizaya/yii2-aigateway",
+    "support": {
+        "issues": "https://github.com/zloizaya/yii2-aigateway/issues",
+        "source": "https://github.com/zloizaya/yii2-aigateway"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-mbstring": "*",
+        "yiisoft/yii2": "^2.0.54",
+        "yiisoft/yii2-bootstrap5": "^2.0",
+        "yiisoft/yii2-httpclient": "^2.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^10.5 || ^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zloizaya\\Yii2AiGateway\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zloizaya\\Yii2AiGateway\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        },
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
